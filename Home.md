@@ -9,5 +9,7 @@ Sklep oferuje funkcjonalny koszyk, umożliwiający zbieranie i zarządzanie zaku
 
 Dzięki połączeniu nowoczesnych technologii frontendu i backendu, "Skelp" stawia na jakość obsługi klienta i dostarcza niezawodne narzędzia do wygodnych zakupów online. To miejsce, gdzie innowacyjność idzie w parze z prostotą obsługi, tworząc idealne środowisko dla wszystkich miłośników wygodnych zakupów przez internet.
 
+Zobacz jak zainstalować aplikację [[Tutaj|Instalacja]]
+
 
 
