@@ -19,6 +19,7 @@ git clone https://github.com/PIK23/skelp_internetowy.git && cd skelp_internetowy
 # Uruchomienie
 Będąc w folderze `skelp_internetowy`:
 ```bash
-docker-compose up
+sudo systemctl start docker
+sudo docker-compose up
 ```
 W sieci lokalnej na porcie `8080` pojawi się strona sklepu
