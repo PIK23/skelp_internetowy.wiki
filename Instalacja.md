@@ -12,7 +12,7 @@ sudo apt-get update && sudo apt-get install nodejs -y
 
 ```bash
 sudo apt install docker docker-buildx docker-compose openjdk-17-jdk
-git clone git@github.com:PIK23/skelp_internetowy.git && cd skelp_internetowy
+git clone https://github.com/PIK23/skelp_internetowy.git && cd skelp_internetowy
 ./build.sh
 ```
 
