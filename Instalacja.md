@@ -21,3 +21,4 @@ Będąc w folderze `skelp_internetowy`:
 ```bash
 docker-compose up
 ```
+W sieci lokalnej na porcie `8080` pojawi się strona sklepu
