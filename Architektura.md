@@ -16,4 +16,7 @@ Napisany w Reakcie, buduje jednorazowo pliki statyczne, z których następnie ko
 * ngnix
 
 Jest to serwer http, który korzysta ze zbudowanych plików przez frontend i komunikuje się z backendem. Jest to kluczowy element do interakcji z użytkownikiem, jak i do obsługi API backendu.
+* keycloak
+
+Jest serwer, który chodzi na osobnym dockerze i to on obsługuje sesje użytkowników. Dlatego też backend czasem odpytuje keycloaka o użytkownika czy ma sesje stworzoną i jak ma to dla niego zwraca id koszyka. 
 
