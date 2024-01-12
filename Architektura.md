@@ -3,7 +3,7 @@
 
 
 # Opis architektury
-Cała aplikacja składa się z 4 większych komponentów, których diagram został przedstawiony powyżej, zaś opis poniżej.
+Cała aplikacja składa się z 5 większych komponentów, których diagram został przedstawiony powyżej, zaś opis poniżej.
 * Baza danych
 
 Cassandra działa na porcie 9042 i do niej są kierowane żądania z backendu. Jest ważna dla działania całej aplikacji ze względu na przechowywane informacje o produktach w Skelpie.
