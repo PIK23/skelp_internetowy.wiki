@@ -1,4 +1,5 @@
-![architecture](https://github.com/PIK23/skelp_internetowy/assets/150360383/35117936-70c6-4119-9496-d03645bef8bd)
+![image](https://github.com/PIK23/skelp_internetowy/assets/131388374/85926606-144d-4d16-b225-78ae2885ca9f)
+
 
 
 # Opis architektury
